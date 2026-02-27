@@ -1,0 +1,17 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "vault-hero",
+      "description": "Smart underground waste vault illustration",
+      "imageUrl": "https://picsum.photos/seed/ecovault1/1200/600",
+      "imageHint": "smart waste underground"
+    },
+    {
+      "id": "team-member-1",
+      "description": "Waste management supervisor",
+      "imageUrl": "https://picsum.photos/seed/supervisor1/100/100",
+      "imageHint": "professional man"
+    }
+  ]
+}
